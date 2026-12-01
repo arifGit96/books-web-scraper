@@ -44,7 +44,7 @@ books-web-scraper/
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/books-web-scraper.git
+git clone https://github.com/arifGit96/books-web-scraper.git
 cd books-web-scraper
 python -m venv .venv
 source .venv/bin/activate
